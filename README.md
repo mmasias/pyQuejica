@@ -1,4 +1,4 @@
-# pyQuejica (a.k.a. The Whiner Project)
+# pyQuejica (a.k.a.* The Whiner Projec*t)
 
 Customize the *thinking labels* of Claude Code — those status messages that appear while the model is reasoning or executing tools — by replacing them with your own expressive verbs and phrases.
 
