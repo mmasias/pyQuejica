@@ -76,4 +76,4 @@ The Gemini CLI bundle is split into chunks. The script searched for specific too
 
 ---
 
-pyQuejica is a divertimento, nothing more, made with affection for the models and for the long-suffering users who are learning to deal with such curious artifacts.
+> *pyQuejica is a divertimento, nothing more, made with affection for the models and for the long-suffering users who are learning to deal with such curious artifacts.*
