@@ -47,7 +47,11 @@ session_start.append({
 })
 settings.setdefault('hooks', {})['SessionStart'] = session_start
 
+# Permisos antes que contenido: settings.json puede guardar tokens
+permisos = settings_path.stat().st_mode & 0o777 if settings_path.exists() else 0o600
 tmp = settings_path.with_suffix('.tmp')
+tmp.touch()
+tmp.chmod(permisos)
 tmp.write_text(json.dumps(settings, indent=2, ensure_ascii=False) + '\n')
 tmp.replace(settings_path)
 EOF
