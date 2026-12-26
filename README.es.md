@@ -76,4 +76,4 @@ El bundle de Gemini CLI está dividido en chunks. El script buscaba cadenas espe
 
 ---
 
-pyQuejica es un divertimento, sin más, con cariño a los modelos y a los sufridos usuarios que están aprendiendo a lidiar con tan curiosos artefactos.
+> *pyQuejica es un divertimento, sin más, con cariño a los modelos y a los sufridos usuarios que están aprendiendo a lidiar con tan curiosos artefactos.*
