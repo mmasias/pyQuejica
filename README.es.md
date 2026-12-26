@@ -1,6 +1,8 @@
 # pyQuejica
 
-Personaliza los *thinking labels* de Claude Code — esos textos que aparecen mientras el modelo razona o ejecuta herramientas — sustituyéndolos por verbos y mensajes propios.
+Personaliza los *thinking labels* de Claude Code y de Vibe, la CLI de Mistral: esos textos que aparecen mientras el modelo razona o ejecuta herramientas. Los sustituye por verbos y mensajes propios.
+
+Las secciones siguientes tratan de Claude Code; para Vibe, ver [Vibe (Mistral)](#vibe-mistral).
 
 <div align=center>
 

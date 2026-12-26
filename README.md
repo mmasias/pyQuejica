@@ -1,6 +1,8 @@
 # pyQuejica (a.k.a. *The Whiner Project*)
 
-Customize the *thinking labels* of Claude Code — those status messages that appear while the model is reasoning or executing tools — by replacing them with your own expressive verbs and phrases.
+Customize the *thinking labels* of Claude Code and Vibe, Mistral's CLI: those status messages that appear while the model is reasoning or executing tools. It replaces them with your own expressive verbs and phrases.
+
+The sections below cover Claude Code; for Vibe, see [Vibe (Mistral)](#vibe-mistral).
 
 <div align=center>
 
