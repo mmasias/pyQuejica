@@ -45,6 +45,8 @@ Claude Code reads the `spinnerVerbs` setting from `~/.claude/settings.json` (`mo
 
 ## Vibe (Mistral)
 
+Vibe is French, so it whines with an accent: `verbsVibe.txt` doesn't translate `verbs.txt`, it performs it.
+
 ```bash
 ./installVibe.sh              # patches Vibe and registers the hook
 ./installVibe.sh --uninstall  # undoes both
