@@ -1,6 +1,8 @@
 # pyQuejica (a.k.a. *The Whiner Project*)
 
-Customize the *thinking labels* of Claude Code — those status messages that appear while the model is reasoning or executing tools — by replacing them with your own expressive verbs and phrases.
+Customize the *thinking labels* of Claude Code and Vibe, Mistral's CLI: those status messages that appear while the model is reasoning or executing tools. It replaces them with your own expressive verbs and phrases.
+
+The sections below cover Claude Code; for Vibe, see [Vibe (Mistral)](#vibe-mistral).
 
 <div align=center>
 
@@ -42,6 +44,8 @@ Edit `verbs.txt` (one verb or phrase per line). New verbs go at the top of the f
 Claude Code reads the `spinnerVerbs` setting from `~/.claude/settings.json` (`mode: replace` uses only your verbs; `mode: append` adds them to the stock ones). `sync-spinner-verbs.sh` regenerates that setting from `verbs.txt` whenever they differ. Since this is configuration rather than a binary patch, it survives Claude Code updates.
 
 ## Vibe (Mistral)
+
+Vibe is French, so it whines with an accent: `verbsVibe.txt` doesn't translate `verbs.txt`, it performs it.
 
 ```bash
 ./installVibe.sh              # patches Vibe and registers the hook

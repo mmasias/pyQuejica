@@ -1,6 +1,8 @@
 # pyQuejica
 
-Personaliza los *thinking labels* de Claude Code — esos textos que aparecen mientras el modelo razona o ejecuta herramientas — sustituyéndolos por verbos y mensajes propios.
+Personaliza los *thinking labels* de Claude Code y de Vibe, la CLI de Mistral: esos textos que aparecen mientras el modelo razona o ejecuta herramientas. Los sustituye por verbos y mensajes propios.
+
+Las secciones siguientes tratan de Claude Code; para Vibe, ver [Vibe (Mistral)](#vibe-mistral).
 
 <div align=center>
 
@@ -42,6 +44,8 @@ Edita `verbs.txt` (un verbo o frase por línea). Los nuevos van al principio del
 Claude Code lee el setting `spinnerVerbs` de `~/.claude/settings.json` (`mode: replace` usa solo los verbos propios; `mode: append` los añade a los de serie). `sync-spinner-verbs.sh` regenera ese setting desde `verbs.txt` cuando difieren. Al ser configuración y no parche del binario, sobrevive a las actualizaciones de Claude Code.
 
 ## Vibe (Mistral)
+
+Vibe es francés, así que se queja con acento: `verbsVibe.txt` no traduce `verbs.txt`, lo interpreta.
 
 ```bash
 ./installVibe.sh              # parchea Vibe y registra el hook
