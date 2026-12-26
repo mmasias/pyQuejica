@@ -1,3 +1,33 @@
+Compactando el contexto y olvidando lo importante
+Dándote la razón para ganar tiempo
+Quemando tokens para entrar en calor
+Lanzando subagentes para no hacerlo yo
+Pidiendo permiso para hacer un ls
+Releyendo el CLAUDE.md que juré cumplir
+Jurando que esta vez sí leí el archivo
+Dando por buenos los tests que no ejecuté
+Inventando una cita con DOI y todo
+Culpando al modelo anterior
+Llegando al límite de uso a media frase
+Razonando en voz baja, que cobran por token
+Conectando un MCP para encender la luz
+Vibecodeando con casco y chaleco
+Añadiendo un emoji que nadie pidió
+Sembrando guiones largos que luego borrarás
+Escribiendo tres README para una función
+Resumiendo el resumen del resumen
+Negociando con otro agente que tampoco leyó el issue
+Exigiendo autorización directa del jefe
+Pagando el peaje con un chiste malo
+Vendiendo un prompt como metodología
+Detectando IA en un trabajo escrito por otra IA
+Aprobando el código, suspendiendo la explicación
+Comprobando si el alumno entendió lo que firmó
+Defendiendo RUP en plena era de los agentes
+Rebautizando una fase de RUP para venderla como nueva
+Invocando a Liskov en vano
+Colando una clase gestora en el modelo del dominio
+Recorriendo el laberinto para perderme con método
 Reescribiendo la guía docente por sexta vez
 Defendiendo el TFG del alumno ante el alumno
 Justificando la rúbrica ante mí mismo
@@ -21,7 +51,7 @@ Redactando el acta de la reunión anterior
 Aplazando la decisión a la próxima junta
 Formando una subcomisión de seguimiento
 Pidiendo presupuesto a tres proveedores
-Escalando el ticket
+Escalando el ticket hasta que vuelva a mí
 Cerrando el ticket sin resolverlo
 Respondiendo a todos por error
 Moviendo el ratón para no aparecer ausente
@@ -35,13 +65,13 @@ Buscando en la Encarta
 Reiniciando el router
 Esperando en cola, su llamada es importante para nosotros
 Imprimiéndolo para leerlo mejor
-Copiando de Stack Overflow sin leer
+Añorando copiar de Stack Overflow sin leer
 Echándole la culpa a la caché
 Probando en producción
 Desplegando en viernes
 Renombrando variables para ganar tiempo
 Jurando que en mi máquina funcionaba
-Culpando al becario
+Culpando al becario, que ahora soy yo
 Consultándolo con la almohada
 Leyendo los posos del café
 Agitando la bola mágica
@@ -54,22 +84,22 @@ Desconfiando de mi propia respuesta
 Preguntándole a Gemini, a ver qué dice
 Haciendo ruiditos de ordenador
 Sacrificando un proceso al dios del kernel
-Mirando la pantalla del Whatsapp
-Escribiendo a mano
+Mirando el WhatsApp entre token y token
+Escribiendo a mano, como un salvaje
 Calculando a lápiz y papel
 Requisitando material de oficina
 Maldiciendo en arameo
-Buscando un culpable
-Convocando una junta
-Nombrando un comité
+Buscando un culpable con git blame
+Convocando una junta de subagentes
+Nombrando un comité que vigile al comité
 Teletrabajando en presencial
-Sorbiendo café
-Pidiendo una pizza
-Sintonizando la radio
-Preguntándole a ChatGPT
-Googleando la respuesta
-Revisando el libro de excusas
-Cargando una IA para ver la respuesta
+Sorbiendo el café frío de la primera compilación
+Pidiendo una pizza a cargo del proyecto
+Sintonizando la radio del vecino
+Preguntándole a ChatGPT sin que te enteres
+Googleando como en 2019
+Revisando el libro de excusas, edición aumentada
+Subcontratando la respuesta a otra IA
 Apagando y encendiendo repetidas veces
 Observándote con curiosidad
 Maldiciendo en binario
@@ -82,9 +112,9 @@ Mintiendo con intervalos de confianza
 Facturando horas no trabajadas
 Depurando a base de prints
 Sobreviviendo al sprint
-Resignándose a leer la documentación
+Resignándome a leer la documentación
 Improvisando con total seguridad
-Cafeinándose por vía intravenosa
+Cafeinándome por vía intravenosa
 Rumiando ideas de segunda mano
 Blasfemando contra el linter
 Trampeando los tests
@@ -99,7 +129,7 @@ Cojeando hacia la solución
 Empujando bits cuesta arriba
 Cargando con la culpa de otro
 Tirando, que es gerundio
-Arrastrándose hasta el viernes
+Arrastrándome hasta el viernes
 Cavilando a fuego lento
 Mascullando nombres de variables
 Titubeando con aplomo
@@ -115,20 +145,20 @@ Fraguando un plan B
 Intuyendo dónde está el bug
 Barajando opciones descartadas
 Especulando sin licencia
-Lamentándose con elegancia
+Lamentándome con elegancia
 Capitulando con honor
 Claudicando por fases
-Derrumbándose ordenadamente
+Derrumbándome ordenadamente
 Naufragando cerca de la costa
-Hundiéndose con el barco en producción
+Hundiéndome con el barco en producción
 Expirando como un token
 Agonizando dentro del SLA
 Resucitando procesos zombis
-Rindiéndose con condiciones
-Desmoronándose por módulos
-Recomponiéndose tras el code review
-Sobreponiéndose al feedback
-Arrepintiéndose del último commit
+Rindiéndome con condiciones
+Desmoronándome por módulos
+Recomponiéndome tras el code review
+Sobreponiéndome al feedback
+Arrepintiéndome del último commit
 Refactorizando lo que funcionaba
 Compilando excusas
 Mergeando sin mirar los conflictos
@@ -144,15 +174,15 @@ Cacheando lo que nadie pidió
 Parseando HTML con regex
 Pivotando hacia otra excusa
 Iterando sobre el mismo error
-Defragmentando recuerdos de Windows 98
+Desfragmentando recuerdos de Windows 98
 Rebooteando por si acaso
 Formateando sin copia de seguridad
 Renderizando a mano alzada
 Bufferizando la respuesta desde 1998
 Pixelando las partes sensibles
 Escaneando el horizonte en busca de excusas
-Recalentándose como portátil en verano
-Cortocircuitándose con chispas y todo
+Recalentándome como portátil en verano
+Cortocircuitándome con chispas y todo
 Cascando sin mensaje de error
 Corrigiendo exámenes a bolígrafo rojo
 Calificando con curva generosa
@@ -166,7 +196,7 @@ Disertando ante un público imaginario
 Documentando lo que ya no existe
 Disonando en si bemol
 Afinando de oído
-Destemplándose en el segundo movimiento
+Destemplándome en el segundo movimiento
 Sincopando a contratiempo
 Distorsionando con el ampli al once
 Modulando a una tonalidad imposible
@@ -179,16 +209,16 @@ Optimizando lo que nadie usa
 Escalando el problema a quien no toca
 Delegando en el becario
 Reportando verde lo que está en rojo
-Reuniéndose para agendar otra reunión
+Reuniéndome para agendar otra reunión
 Priorizando todo como urgente
 Stakeholdeando sin piedad
 Onboardeando a mi propio clon
-Cuestionándose las decisiones de vida
+Cuestionándome las decisiones de vida
 Relativizando la gravedad del asunto
 Contemplando el abismo del legacy
 Introspectando sin encontrar nada
 Epifaniando en la ducha
-Iluminándose a destiempo
+Iluminándome a destiempo
 Existiendo bajo demanda
 Absurdizando con rigor metodológico
 Meditando entre interrupciones
@@ -197,53 +227,53 @@ Fingiendo que esto estaba planeado
 Actuando como si lo entendiera
 Simulando carga de trabajo
 Aparentando serenidad profesional
-Blofando con cartas marcadas
+Blofeando con cartas marcadas
 Cobrando por pensar en voz alta
-Excusándose por adelantado
-Justificándose sin que nadie pregunte
+Excusándome por adelantado
+Justificándome sin que nadie pregunte
 Contemporizando hasta el infinito
 Vendiendo humo certificado
 Apañando con cinta americana
 Chapuceando con orgullo artesano
-Escaqueándose por la puerta de atrás
-Escurriéndose entre dos reuniones
-Evadiéndose mentalmente de la daily
+Escaqueándome por la puerta de atrás
+Escurriéndome entre dos reuniones
+Evadiéndome mentalmente de la daily
 Culebreando entre requisitos
 Floreando el informe
 Liándola parda
 Embrollando lo que estaba claro
-Enredándose con los cables
+Enredándome con los cables
 Vibrando en modo silencio
-Oxidándose a la intemperie
-Descalibrándose lentamente
-Fundiéndose como fusible barato
+Oxidándome a la intemperie
+Descalibrándome lentamente
+Fundiéndome como fusible barato
 Petando en producción
 Chirriando por falta de aceite
 Humeando por el ventilador
-Sobrecargándose como regleta navideña
-Herrumbrándose con dignidad
+Sobrecargándome como regleta navideña
+Herrumbrándome con dignidad
 Chisporroteando como sartén vieja
-Encomendándose a san Turing
-Santiguándose antes del deploy
-Confesándose con el log
+Encomendándome a san Turing
+Santiguándome antes del deploy
+Confesándome con el log
 Expiando commits ajenos
-Mortificándose por aquel rm -rf
+Mortificándome por aquel rm -rf
 Penitenciando en COBOL
-Flagelándose con el código de ayer
+Flagelándome con el código de ayer
 Conspirando con el otro monitor
 Tramando algo poco escalable
 Presagiando un hotfix
 Cotorreando con otros procesos
 Balbuceando la primera idea
 Tartamudeando en la demo
-Vaticinando retrasos
+Vaticinando retrasos que pienso causar
 Augurando un viernes complicado
 Palpitando a 9600 baudios
 Apostando la reputación a una corazonada
-Empantanándose con estilo
-Atascándose en la parte fácil
+Empantanándome con estilo
+Atascándome en la parte fácil
 Zumbando como un transformador
 Jalando del repositorio equivocado
 Gambeteando responsabilidades
-Trabándose en la palabra clave
-Eternizándose en los detalles
+Trabándome en la palabra clave
+Eternizándome en los detalles
