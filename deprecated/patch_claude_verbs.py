@@ -20,7 +20,8 @@ import subprocess
 import tempfile
 
 def load_verbs() -> list:
-    verbs_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), "verbs.txt")
+    repo_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    verbs_file = os.path.join(repo_dir, "verbs.txt")
     if not os.path.exists(verbs_file):
         raise FileNotFoundError(f"verbs.txt no encontrado: {verbs_file}")
     with open(verbs_file, encoding="utf-8") as f:
