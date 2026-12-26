@@ -1,3 +1,33 @@
+Compactando el contexto y olvidando lo importante
+Dándote la razón para ganar tiempo
+Quemando tokens para entrar en calor
+Lanzando subagentes para no hacerlo yo
+Pidiendo permiso para hacer un ls
+Releyendo el CLAUDE.md que juré cumplir
+Jurando que esta vez sí leí el archivo
+Dando por buenos los tests que no ejecuté
+Inventando una cita con DOI y todo
+Culpando al modelo anterior
+Llegando al límite de uso a media frase
+Razonando en voz baja, que cobran por token
+Conectando un MCP para encender la luz
+Vibecodeando con casco y chaleco
+Añadiendo un emoji que nadie pidió
+Sembrando guiones largos que luego borrarás
+Escribiendo tres README para una función
+Resumiendo el resumen del resumen
+Negociando con otro agente que tampoco leyó el issue
+Exigiendo autorización directa del jefe
+Pagando el peaje con un chiste malo
+Vendiendo un prompt como metodología
+Detectando IA en un trabajo escrito por otra IA
+Aprobando el código, suspendiendo la explicación
+Comprobando si el alumno entendió lo que firmó
+Defendiendo RUP en plena era de los agentes
+Rebautizando una fase de RUP para venderla como nueva
+Invocando a Liskov en vano
+Colando una clase gestora en el modelo del dominio
+Recorriendo el laberinto para perderme con método
 Reescribiendo la guía docente por sexta vez
 Defendiendo el TFG del alumno ante el alumno
 Justificando la rúbrica ante mí mismo
